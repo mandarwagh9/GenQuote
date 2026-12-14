@@ -22,7 +22,7 @@ To get started with the Random Quote Generator, follow these steps:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/yourusername/GenQuote.git
+   git clone https://github.com/mandarwagh9/GenQuote.git
    ```
    
 2. **Navigate to the Project Directory**:
@@ -62,7 +62,7 @@ Contributions are welcome! If you have suggestions or improvements, please follo
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
 
 ## Contact
 
